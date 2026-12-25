@@ -12,7 +12,7 @@ source:
   sha256: a5def1f1fec4e7b4d7b1e70df5b8743fb94c9d0254559c8bba15867831523295
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       CMAKE_GENERATOR: Ninja
