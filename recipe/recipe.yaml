@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.1"
+  version: "0.3.2"
 
 package:
   name: fast-text-splitter
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/fast-text-splitter/fast_text_splitter-${{ version }}.tar.gz
-  sha256: a5def1f1fec4e7b4d7b1e70df5b8743fb94c9d0254559c8bba15867831523295
+  sha256: 7e3539731c889df65b14d5ca91d6a9f5ebb1530d28857ebc8b796b38d4bd5b6f
 
 build:
-  number: 2
+  number: 0
   script:
     env:
       CMAKE_GENERATOR: Ninja
